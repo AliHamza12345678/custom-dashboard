@@ -1,0 +1,6 @@
+{
+  "name": "OmniCMS - Dynamic CMS & Website Builder",
+  "description": "Production-ready customizable Content Management System with dynamic page builder, blog, e-commerce, media library, role-based access control, theme customizer, and analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
